@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Responsive Registration Form</title>
+</head>
+<body>
+<center>
+  <h2>Responsive Registration Form</h2>
+
+  <form action="/register" method="post">
+    <!-- Email -->
+    <input type="email" id="email" name="email" placeholder="Email" /><br><br>
+
+    <!-- Password -->
+    <input type="password" id="password" name="password" placeholder="Password" /><br><br>
+
+    <!-- Re-type Password -->
+    <input type="password" id="retype_password" name="retype_password" placeholder="Re-type Password" /><br><br>
+
+    <!-- First Name & Last Name -->
+    <input type="text" id="first_name" name="first_name" placeholder="First Name" />
+    
+    <input type="text" id="last_name" name="last_name" placeholder="Last Name" /><br><br>
+
+    <!-- Gender Radio Buttons -->
+    <input type="radio" id="male" name="gender" value="Male" />
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="Female" />
+    <label for="female">Female</label><br><br>
+
+    <!-- Country Dropdown -->
+    <select name="country" id="country">
+      <option value="">Select a country</option>
+      <option value="india">India</option>
+      <option value="china">China</option>
+      <option value="japan">Japan</option>
+      <option value="malaysia">Malaysia</option>
+      <option value="ireland">Ireland</option>
+    </select><br><br>
+
+    <!-- Checkboxes -->
+    <input type="checkbox" id="terms" name="terms" value="agree" />
+    <label for="terms">I agree with terms and conditions</label><br>
+
+    <input type="checkbox" id="newsletter" name="newsletter" value="subscribe" />
+    <label for="newsletter">I want to receive the newsletter</label><br><br>
+
+    <!-- Submit Button -->
+    <button type="submit">Register</button>
+  </form>
+</center>
+</body>
+</html>
