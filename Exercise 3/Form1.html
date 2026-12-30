@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Registration Form</title>
+  <link rel="stylesheet" href="Form1.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Responsive Registration Form</h2>
+    <form>
+      <div class="input-group">
+        <span class="icon">&#9993;</span>
+        <input type="email" placeholder="Email" required />
+      </div>
+
+      <div class="input-group">
+        <span class="icon">&#128274;</span>
+        <input type="password" placeholder="Password" required />
+      </div>
+
+      <div class="input-group">
+        <span class="icon">&#128274;</span>
+        <input type="password" placeholder="Re-type Password" required />
+      </div>
+
+      <div class="name-row">
+        <div class="input-group half">
+          <span class="icon">&#128100;</span>
+          <input type="text" placeholder="First Name" required />
+        </div>
+        <div class="input-group half">
+          <span class="icon">&#128100;</span>
+          <input type="text" placeholder="Last Name" required />
+        </div>
+      </div>
+
+      <div class="radio-group">
+        <input type="radio" id="male" name="gender" value="Male" />
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female" />
+        <label for="female">Female</label>
+      </div>
+
+      <select class="country-select">
+        <option value="" disabled selected>Select a country</option>
+        <option value="India">India</option>
+        <option value="China">China</option>
+        <option value="Japan">Japan</option>
+        <option value="Malaysia">Malaysia</option>
+        <option value="Ireland">Ireland</option>
+      </select>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="agree" />
+        <label for="agree">I agree with terms and conditions</label>
+      </div>
+
+      <div class="checkbox-group">
+        <input type="checkbox" id="subscribe" />
+        <label for="subscribe">I want to receive the newsletter</label>
+      </div>
+
+      <button type="submit" class="btn-register">Register</button>
+    </form>
+  </div>
+
+</body>
+</html>

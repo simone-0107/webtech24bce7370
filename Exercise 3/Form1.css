@@ -1,0 +1,97 @@
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.form-container {
+  width: 380px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border: 6px solid #e6e6e6;
+  text-align: center; 
+}
+
+.input-group {
+  border: 1px solid #cccccc;
+  margin: 0 auto 15px auto;
+  padding: 8px;
+}
+
+.input-group > input {
+  border: none;
+  outline: none;
+  width: 85%;
+  padding-left: 8px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.icon {
+  color: #333333;
+  border-right: 1px solid #cccccc;
+  padding-right: 8px;
+}
+
+.name-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.half {
+  width: 44%;
+  margin: 0 0 15px 0;
+}
+
+.half > input {
+  width: 70%;
+  text-align: center;
+}
+
+.radio-group {
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.radio-group > label {
+  margin-right: 15px;
+}
+
+.country-select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  font-size: 14px;
+  color: #555555;
+  text-align: center;
+}
+
+.checkbox-group {
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #333333;
+}
+
+.btn-register {
+  width: 100%;
+  padding: 12px;
+  background-color: #efefef;
+  border: none;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Pseudo-class */
+.btn-register:hover {
+  background-color: #d9d9d9;
+}
